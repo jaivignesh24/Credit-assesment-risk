@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.ipynb_checkpoints
+
+# Node
+node_modules/
+build/
+
+# Environment
+.env
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dataset large files
+*.csv
